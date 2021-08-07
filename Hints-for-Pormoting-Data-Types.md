@@ -27,6 +27,8 @@ still in the old range.
 
 Fixed Data Types (fixed8..fixed64,sfixed8..sfixed64,float,double)
 ---
+|change item|change options|
+---|---
 |storage type|fixed length of bits according to type|
 |range expansion|not possible|
 |type change|no compatbile types|
@@ -34,6 +36,8 @@ Fixed Data Types (fixed8..fixed64,sfixed8..sfixed64,float,double)
 
 Unsigned Integer Types (uint8..uint64)
 ----
+|change item|change options|
+---|---
 |storage type|variable length|
 |range expansion|expansion to higher number of bits possible|
 |type change|for uintxx possible to intyy with xx\<yy|
@@ -41,6 +45,8 @@ Unsigned Integer Types (uint8..uint64)
 
 Regular Integer Types (bool, enums, int8..int64)
 ---
+|change item|change options|
+---|---
 |storage type|variable length, negative numbers always require 10 bytes|
 |range expansion|expansion to higher number of bits possible|
 |type change|to uintxx possible if negative values were never used|
@@ -48,24 +54,32 @@ Regular Integer Types (bool, enums, int8..int64)
 
 Signed Integer Types (sint8..sint64)
 ---
+|change item|change options|
+---|---
 |storage type|variable length, negative numbers encoded efficiently|
 |range expansion|expansion to higher number of bits possible|
 |type change|no compatible types|
 
 String Type (string)
 ---
+|change item|change options|
+---|---
 |storage type|variable length prefix followed by data|
 |type change|to bytes possible|
 
 
 Bytes Type (bytes)
 ---
+|change item|change options|
+---|---
 |storage type|variable length prefix followed by data|
 |type change|no compatible types|
 
 
 Message Types (message)
 ---
+|change item|change options|
+---|---
 |storage type|variable length prefix followed by data|
 |type change|addition of new fields possible|
 
